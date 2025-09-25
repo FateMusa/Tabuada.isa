@@ -1,0 +1,4 @@
+
+@url = https://super-duper-waffle-7vw4g4gpvg7cp5j9-3000.app.github.dev/
+
+GET {{url}}/api/v1?numero=9
